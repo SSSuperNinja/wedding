@@ -256,8 +256,8 @@ Hero
   -webkit-background-size: cover;
   -moz-background-size: cover;
   -o-background-size: cover;
-  background-size: cover;
-  position: relative;
+  background-size: contain;
+  background-position: top center;
 
   /*.rsvp-btn {
     position: absolute;
